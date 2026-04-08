@@ -21,7 +21,7 @@
     "@types/express": "^5.0.3",
     "cors": "^2.8.5",
     "date-fns": "^4.1.0",
-    "drizzle-orm": "^0.44.3",
+    "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.2",
     "expo": "53.0.20",
     "expo-constants": "^17.1.7",
